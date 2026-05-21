@@ -1,0 +1,25 @@
+# ─── API KEYS & SECRETS (CRITICAL) ───
+.env
+.env.local
+.env.development
+.env.production
+
+# ─── STREAMLIT INTERNAL CONFIGS ───
+.streamlit/
+! .streamlit/config.toml
+
+# ─── PYTHON RUNTIME & CACHES ───
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.pypy/
+
+# ─── LOCAL EMBEDDING MODEL CACHE ───
+# Stops downloaded transformer weights from bloating your repository
+.cache/
+.huggingface/
+
+# ─── OPERATING SYSTEM JUNK ───
+.DS_Store
+Thumbs.db
